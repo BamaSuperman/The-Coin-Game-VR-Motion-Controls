@@ -36,16 +36,20 @@ Outputs:
 - `TheCoinGameVR/bin/Release/TheCoinGameVR.dll`
 - `x64/Release/TCGVR_OpenXR.dll`
 
-Builds do not automatically install into the game. Back up the installed files
-before testing. The v0.0.90 release uses the validated existing native binary,
-not a newly rebuilt native DLL; a local rebuild is not guaranteed byte-identical.
-The managed code corresponds to the successfully tested 0.0.89 vehicle-test D
-configuration. v0.0.90 is the public package version; the DLL keeps its tested
-0.0.89 internal marker. A Release rebuild of the development project matched
-the installed DLL and successful test log hash byte-for-byte. Compiler versions,
-source paths, PDB settings, and dependency versions can affect reproducibility
-when building the portable publication copy on another machine.
+Builds leave the installed game files alone. Back up your installed mod DLLs before testing a new build.
 
-Check head tracking, stereo/world stability, recentering, controller/mouse aim,
-grabbing, UI hints, menus, and scene transitions in the headset after changes.
-Successful compilation alone does not establish correct VR behavior.
+## Motion Controls v1.2.3 release verification
+
+The published Windows x64 ZIP uses the tested binaries from the Steam installation of The Coin Game 1.0.11, with Unity 2022.3.62f3 Mono and MelonLoader 0.7.3. The managed DLL retains its upstream MelonLoader version label, v0.0.89. The package version is v1.2.3.
+
+| Released file | SHA-256 |
+| --- | --- |
+| Mods/TheCoinGameVR.dll | 3347287BABA02773FFC6954E6558106BBE1A5B1EA37F1FC85B182169CC8E4007 |
+| TCGVR_OpenXR.dll | 1A602479258DA48BD4CC942B79046B53578672E5C4F4F7787F29D2AB813E3491 |
+| openxr_loader.dll | 38E5CFB963BE667E4E51D830CF93FA53326CE0710B6BD5C1BC63985BF0AFD0F0 |
+
+A clean Release x64 rebuild in the development directory produced a byte-identical managed DLL. The rebuilt native DLL has the same size as the published bridge and identical executable code, data, unwind tables, resources, and relocations. The differing bytes were confined to PE timestamps and the CodeView PDB GUID. An independent build path, compiler or SDK version may also affect output hashes.
+
+The OpenXR loader is the packaged Khronos dependency (1.1.63.0). The solution builds the mod and bridge using an existing OpenXR SDK build. Obtain the loader from the corresponding SDK build when assembling a new test package.
+
+After rebuilding, check stereo rendering, head and hand tracking, movement and turning, menu navigation, watch text, and the arcade and vehicle controls in the headset.

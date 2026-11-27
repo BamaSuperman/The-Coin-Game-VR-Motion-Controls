@@ -2,6 +2,8 @@
 
 **v1.2.3 | PCVR | OpenXR | Community mod**
 
+[![Mod ZIP downloads](https://img.shields.io/github/downloads/BamaSuperman/The-Coin-Game-VR-Motion-Controls/v1.2.3/TheCoinGameVR-MotionControls-v1.2.3-Windows-x64.zip?label=Mod%20downloads&color=brightgreen)](https://github.com/BamaSuperman/The-Coin-Game-VR-Motion-Controls/releases/tag/v1.2.3)
+
 Experience The Coin Game in VR with tracked motion-controller hands! Explore the island, visit arcades, drive golf carts, race go-karts, take limo rides and enjoy amusement park attractions.
 
 Built upon [Hoshi82's original The Coin Game VR](https://github.com/Hoshi82/TheCoinGameVR). Special thanks to Hoshi82 for creating the VR foundation that made this expansion possible.

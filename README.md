@@ -8,6 +8,8 @@ Built upon [Hoshi82's original The Coin Game VR](https://github.com/Hoshi82/TheC
 
 [![Watch the full gameplay trailer](https://img.youtube.com/vi/Y_0AfL_tDPo/hqdefault.jpg)](https://www.youtube.com/watch?v=Y_0AfL_tDPo)
 
+https://github.com/user-attachments/assets/3a322e85-b17a-48e8-8dad-cb2bfcff679b
+
 **[Watch the full trailer](https://www.youtube.com/watch?v=Y_0AfL_tDPo)** · **[Releases](https://github.com/BamaSuperman/The-Coin-Game-VR-Motion-Controls/releases)** · **[Buy me a coffee](https://buymeacoffee.com/bamasuperman)**
 
 ## Features
@@ -17,6 +19,9 @@ Built upon [Hoshi82's original The Coin Game VR](https://github.com/Hoshi82/TheC
 - Controller-driven vehicles.
 - Smooth and snap turning, teleport movement and seated height adjustment.
 - Expanded watch message reader and in-game VR settings.
+
+- <img width="1672" height="941" alt="Neon Arcade VR Controller Guide" src="https://github.com/user-attachments/assets/d5d6a65e-60e2-45f5-aa1f-8f87a2f0a8fc" />
+
 
 Some arcade machines retain the original aiming controls.
 

@@ -8,6 +8,8 @@ Experience The Coin Game in VR with tracked motion-controller hands! Explore the
 
 Built upon [Hoshi82's original The Coin Game VR](https://github.com/Hoshi82/TheCoinGameVR). Special thanks to Hoshi82 for creating the VR foundation that made this expansion possible.
 
+[Hoshi82’s v0.0.91 release](https://github.com/Hoshi82/TheCoinGameVR/releases/tag/v0.0.91) adapts this fork’s motion-control work and adds Valve Index bindings. That separate build was tested on a Bigscreen Beyond 2e with Index controllers; this fork’s v1.2.3 ZIP was tested on Quest 3 with Virtual Desktop and VDXR.
+
 [![Watch the full gameplay trailer](https://img.youtube.com/vi/Y_0AfL_tDPo/hqdefault.jpg)](https://www.youtube.com/watch?v=Y_0AfL_tDPo)
 
 https://github.com/user-attachments/assets/3a322e85-b17a-48e8-8dad-cb2bfcff679b
@@ -27,9 +29,11 @@ https://github.com/user-attachments/assets/3a322e85-b17a-48e8-8dad-cb2bfcff679b
 
 Some arcade machines retain the original aiming controls.
 
+**In development:** I’m working on more immersive motion controls for all of the physical games in The Coin Game.
+
 ## Download and installation
 
-The first motion-control package is v1.2.3 for Windows x64. Look for `TheCoinGameVR-MotionControls-v1.2.3-Windows-x64.zip` on the [Releases page](https://github.com/BamaSuperman/The-Coin-Game-VR-Motion-Controls/releases) once published. Do not install GitHub's automatically generated source-code ZIP.
+**[Download v1.2.3 for Windows x64 (ZIP)](https://github.com/BamaSuperman/The-Coin-Game-VR-Motion-Controls/releases/download/v1.2.3/TheCoinGameVR-MotionControls-v1.2.3-Windows-x64.zip)**. Do not install GitHub's automatically generated source-code ZIP.
 
 1. Install the [Microsoft Visual C++ v14 Redistributable (x64)](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist/).
 2. Close the game and back up your saves and existing mod files.
